@@ -39,7 +39,7 @@
 
 ### Windows: prebuilt executable
 
-1. Download [`mandelbrot-set.exe`](https://github.com/ThiccTheo/mandelbrot-set/raw/main/mandelbrot-set.exe) (64-bit), or clone the repository and use the copy in its root.
+1. Download [`mandelbrot-set.exe`](https://github.com/TheodoreClarkLee/mandelbrot-set/raw/main/mandelbrot-set.exe) (64-bit), or clone the repository and use the copy in its root.
 2. Double-click it. It needs no other files from this repository.
 
 > [!NOTE]
@@ -50,7 +50,7 @@
 Requires [Rust](https://rustup.rs/) 1.76 or later.
 
 ```sh
-git clone https://github.com/ThiccTheo/mandelbrot-set.git
+git clone https://github.com/TheodoreClarkLee/mandelbrot-set.git
 cd mandelbrot-set
 cargo run --release
 ```
